@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI春节拜年信息生成器</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <h1>🧧 AI春节拜年信息生成器</h1>
+            <p>选择角色，让AI为您生成专属拜年祝福</p>
+        </header>
+
+        <!-- 角色选择区域 -->
+        <section class="role-selection">
+            <h2>选择拜年对象</h2>
+            <div class="role-grid">
+                <div class="role-card" data-role="family">
+                    <div class="role-icon">👨‍👩‍👧‍👦</div>
+                    <div class="role-name">家人</div>
+                </div>
+                <div class="role-card" data-role="friend">
+                    <div class="role-icon">👫</div>
+                    <div class="role-name">朋友</div>
+                </div>
+                <div class="role-card" data-role="colleague">
+                    <div class="role-icon">👨‍💼</div>
+                    <div class="role-name">同事</div>
+                </div>
+                <div class="role-card" data-role="boss">
+                    <div class="role-icon">👨‍💼</div>
+                    <div class="role-name">领导</div>
+                </div>
+                <div class="role-card" data-role="teacher">
+                    <div class="role-icon">👩‍🏫</div>
+                    <div class="role-name">老师</div>
+                </div>
+                <div class="role-card" data-role="customer">
+                    <div class="role-icon">🤝</div>
+                    <div class="role-name">客户</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 生成按钮 -->
+        <section class="generate-section">
+            <button id="generateBtn" class="generate-btn">✨ 生成拜年信息</button>
+        </section>
+
+        <!-- 结果展示区域 -->
+        <section class="result-section" id="resultSection" style="display: none;">
+            <!-- 文本拜年信息 -->
+            <div class="text-result">
+                <h3>📝 文本拜年信息</h3>
+                <div class="blessing-text" id="blessingText">
+                    <!-- AI生成的文本将显示在这里 -->
+                </div>
+                <button id="copyBtn" class="action-btn copy-btn">📋 复制文本</button>
+            </div>
+
+            <!-- 图片拜年信息 -->
+            <div class="image-result">
+                <h3>🎨 图文拜年卡片</h3>
+                <div class="card-container" id="cardContainer">
+                    <div class="blessing-card" id="blessingCard">
+                        <div class="card-header">
+                            <h4>🧧 新春快乐 🧧</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-text" id="cardText">
+                                <!-- AI生成的文本将显示在这里 -->
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <div class="qr-code" id="qrCode"></div>
+                            <p class="card-note">扫码生成您的拜年信息</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="image-actions">
+                    <button id="downloadBtn" class="action-btn download-btn">📥 下载图片</button>
+                    <button id="shareBtn" class="action-btn share-btn">📤 分享图片</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 广告区域 -->
+        <section class="ad-section">
+            <div class="ad-container">
+                <h3>📢 广告推广</h3>
+                <div class="ad-content">
+                    <!-- 广告内容将在这里显示 -->
+                    <p>春节特惠活动，点击了解详情</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 打赏区域 -->
+        <section class="donate-section">
+            <h3>❤️ 支持我们</h3>
+            <div class="donate-container">
+                <div class="wechat-pay">
+                    <h4>微信打赏</h4>
+                    <div class="qr-placeholder">
+                        <!-- 微信打赏二维码将在这里显示 -->
+                        <p>微信扫一扫 支持我们</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 底部信息 -->
+        <footer class="footer">
+            <p>&copy; 2024 AI春节拜年信息生成器 | 祝您新年快乐，万事如意！</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
